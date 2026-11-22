@@ -76,7 +76,7 @@
     "club": "Arsenal",
     "position": "Midfield",
     "age": 28,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "transfer_value": 65000000.0
   },
@@ -86,7 +86,7 @@
     "position": "Midfield",
     "age": 27,
     "goals": 3,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 65000000.0
   },
   {
@@ -131,7 +131,7 @@
     "position": "Offence",
     "age": 27,
     "goals": 3,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 55000000.0
   },
   {
@@ -157,7 +157,7 @@
     "club": "Arsenal",
     "position": "Offence",
     "age": 24,
-    "goals": 1,
+    "goals": 2,
     "assists": 0,
     "transfer_value": 50000000.0
   },
@@ -426,7 +426,7 @@
     "name": "James Tarkowski",
     "club": "Everton",
     "position": "Defence",
-    "age": 33,
+    "age": 34,
     "goals": 1,
     "assists": 1,
     "transfer_value": 5000000.0
@@ -597,7 +597,7 @@
     "name": "Jorge Cuenca",
     "club": "Fulham",
     "position": "Defence",
-    "age": 26,
+    "age": 27,
     "goals": 0,
     "assists": 0,
     "transfer_value": 8000000.0
@@ -661,7 +661,7 @@
     "club": "Fulham",
     "position": "Offence",
     "age": 25,
-    "goals": 1,
+    "goals": 2,
     "assists": 0,
     "transfer_value": 20000000.0
   },
@@ -930,7 +930,7 @@
     "name": "Rico Lewis",
     "club": "Man City",
     "position": "Defence",
-    "age": 21,
+    "age": 22,
     "goals": 0,
     "assists": 0,
     "transfer_value": 28000000.0
@@ -1210,7 +1210,7 @@
     "club": "Newcastle",
     "position": "Defence",
     "age": 25,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "transfer_value": 45000000.0
   },
@@ -1229,7 +1229,7 @@
     "position": "Midfield",
     "age": 27,
     "goals": 2,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 14000000.0
   },
   {
@@ -1282,7 +1282,7 @@
     "club": "Newcastle",
     "position": "Offence",
     "age": 28,
-    "goals": 2,
+    "goals": 3,
     "assists": 2,
     "transfer_value": 32000000.0
   },
@@ -1301,7 +1301,7 @@
     "position": "Offence",
     "age": 23,
     "goals": 1,
-    "assists": 1,
+    "assists": 2,
     "transfer_value": 28000000.0
   },
   {
@@ -1326,7 +1326,7 @@
     "name": "Luke O'Nien",
     "club": "Sunderland",
     "position": "Defence",
-    "age": 31,
+    "age": 32,
     "goals": 0,
     "assists": 0,
     "transfer_value": 700000.0
@@ -1552,7 +1552,7 @@
     "club": "Tottenham",
     "position": "Offence",
     "age": 29,
-    "goals": 1,
+    "goals": 2,
     "assists": 1,
     "transfer_value": 28000000.0
   },
@@ -1714,7 +1714,7 @@
     "club": "Leeds United",
     "position": "Midfield",
     "age": 26,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "transfer_value": 22000000.0
   },
@@ -1723,8 +1723,8 @@
     "club": "Leeds United",
     "position": "Offence",
     "age": 29,
-    "goals": 3,
-    "assists": 1,
+    "goals": 4,
+    "assists": 2,
     "transfer_value": 22000000.0
   },
   {
@@ -1750,7 +1750,7 @@
     "club": "Leeds United",
     "position": "Offence",
     "age": 26,
-    "goals": 2,
+    "goals": 4,
     "assists": 0,
     "transfer_value": 25000000.0
   },
@@ -1785,7 +1785,7 @@
     "name": "Kasey McAteer",
     "club": "Ipswich Town",
     "position": "Offence",
-    "age": 24,
+    "age": 25,
     "goals": 0,
     "assists": 0,
     "transfer_value": 10000000.0
@@ -1857,7 +1857,7 @@
     "name": "Ryan Yates",
     "club": "Nottingham",
     "position": "Midfield",
-    "age": 28,
+    "age": 29,
     "goals": 0,
     "assists": 0,
     "transfer_value": 7000000.0
@@ -2082,7 +2082,7 @@
     "name": "Olivier Boscagli",
     "club": "Brighton Hove",
     "position": "Defence",
-    "age": 28,
+    "age": 29,
     "goals": 0,
     "assists": 0,
     "transfer_value": 15000000.0
@@ -2091,7 +2091,7 @@
     "name": "Lewis Dunk",
     "club": "Brighton Hove",
     "position": "Defence",
-    "age": 34,
+    "age": 35,
     "goals": 1,
     "assists": 0,
     "transfer_value": 3500000.0
@@ -2109,7 +2109,7 @@
     "name": "Mats Wieffer",
     "club": "Brighton Hove",
     "position": "Defence",
-    "age": 26,
+    "age": 27,
     "goals": 0,
     "assists": 0,
     "transfer_value": 25000000.0
@@ -2154,7 +2154,7 @@
     "name": "Malick Yalcouy\u00e9",
     "club": "Brighton Hove",
     "position": "Midfield",
-    "age": 20,
+    "age": 21,
     "goals": 2,
     "assists": 0,
     "transfer_value": 12000000.0
@@ -2406,7 +2406,7 @@
     "name": "Adrien Truffert",
     "club": "Bournemouth",
     "position": "Defence",
-    "age": 24,
+    "age": 25,
     "goals": 0,
     "assists": 0,
     "transfer_value": 30000000.0
@@ -2443,7 +2443,7 @@
     "club": "Bournemouth",
     "position": "Midfield",
     "age": 27,
-    "goals": 1,
+    "goals": 2,
     "assists": 2,
     "transfer_value": 25000000.0
   },
@@ -2498,7 +2498,7 @@
     "position": "Offence",
     "age": 27,
     "goals": 5,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 25000000.0
   },
   {
@@ -2506,7 +2506,7 @@
     "club": "Bournemouth",
     "position": "Offence",
     "age": 27,
-    "goals": 5,
+    "goals": 6,
     "assists": 4,
     "transfer_value": 35000000.0
   },
