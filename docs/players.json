@@ -40,7 +40,7 @@
     "club": "Arsenal",
     "position": "Defence",
     "age": 25,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "transfer_value": 70000000.0
   },
@@ -76,7 +76,7 @@
     "club": "Arsenal",
     "position": "Midfield",
     "age": 28,
-    "goals": 1,
+    "goals": 2,
     "assists": 0,
     "transfer_value": 65000000.0
   },
@@ -130,7 +130,7 @@
     "club": "Arsenal",
     "position": "Offence",
     "age": 27,
-    "goals": 3,
+    "goals": 4,
     "assists": 1,
     "transfer_value": 55000000.0
   },
@@ -219,7 +219,7 @@
     "name": "Ross Barkley",
     "club": "Aston Villa",
     "position": "Midfield",
-    "age": 32,
+    "age": 33,
     "goals": 0,
     "assists": 0,
     "transfer_value": 4000000.0
@@ -239,7 +239,7 @@
     "position": "Midfield",
     "age": 29,
     "goals": 1,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 16000000.0
   },
   {
@@ -274,7 +274,7 @@
     "club": "Aston Villa",
     "position": "Offence",
     "age": 20,
-    "goals": 3,
+    "goals": 4,
     "assists": 0,
     "transfer_value": 10000000.0
   },
@@ -328,7 +328,7 @@
     "club": "Chelsea",
     "position": "Defence",
     "age": 23,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "transfer_value": 50000000.0
   },
@@ -355,8 +355,8 @@
     "club": "Chelsea",
     "position": "Midfield",
     "age": 25,
-    "goals": 0,
-    "assists": 0,
+    "goals": 1,
+    "assists": 1,
     "transfer_value": 100000000.0
   },
   {
@@ -383,7 +383,7 @@
     "position": "Offence",
     "age": 26,
     "goals": 3,
-    "assists": 2,
+    "assists": 3,
     "transfer_value": 60000000.0
   },
   {
@@ -400,7 +400,7 @@
     "club": "Chelsea",
     "position": "Offence",
     "age": 19,
-    "goals": 0,
+    "goals": 2,
     "assists": 0,
     "transfer_value": 80000000.0
   },
@@ -454,7 +454,7 @@
     "club": "Everton",
     "position": "Defence",
     "age": 25,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "transfer_value": 18000000.0
   },
@@ -480,7 +480,7 @@
     "name": "Carlos Alcaraz",
     "club": "Everton",
     "position": "Midfield",
-    "age": 23,
+    "age": 24,
     "goals": 0,
     "assists": 0,
     "transfer_value": 15000000.0
@@ -518,7 +518,7 @@
     "position": "Offence",
     "age": 26,
     "goals": 6,
-    "assists": 1,
+    "assists": 2,
     "transfer_value": 30000000.0
   },
   {
@@ -552,7 +552,7 @@
     "name": "Timothy Castagne",
     "club": "Fulham",
     "position": "Defence",
-    "age": 30,
+    "age": 31,
     "goals": 0,
     "assists": 0,
     "transfer_value": 8000000.0
@@ -661,7 +661,7 @@
     "club": "Fulham",
     "position": "Offence",
     "age": 25,
-    "goals": 2,
+    "goals": 4,
     "assists": 0,
     "transfer_value": 20000000.0
   },
@@ -769,7 +769,7 @@
     "club": "Liverpool",
     "position": "Midfield",
     "age": 26,
-    "goals": 2,
+    "goals": 3,
     "assists": 1,
     "transfer_value": 100000000.0
   },
@@ -778,8 +778,8 @@
     "club": "Liverpool",
     "position": "Midfield",
     "age": 23,
-    "goals": 2,
-    "assists": 4,
+    "goals": 3,
+    "assists": 5,
     "transfer_value": 100000000.0
   },
   {
@@ -923,7 +923,7 @@
     "position": "Defence",
     "age": 24,
     "goals": 1,
-    "assists": 3,
+    "assists": 4,
     "transfer_value": 70000000.0
   },
   {
@@ -994,7 +994,7 @@
     "club": "Man City",
     "position": "Offence",
     "age": 26,
-    "goals": 9,
+    "goals": 12,
     "assists": 0,
     "transfer_value": 200000000.0
   },
@@ -1004,7 +1004,7 @@
     "position": "Offence",
     "age": 24,
     "goals": 1,
-    "assists": 1,
+    "assists": 2,
     "transfer_value": 75000000.0
   },
   {
@@ -1039,8 +1039,8 @@
     "club": "Man United",
     "position": "Defence",
     "age": 31,
-    "goals": 0,
-    "assists": 0,
+    "goals": 1,
+    "assists": 1,
     "transfer_value": 8000000.0
   },
   {
@@ -1084,8 +1084,8 @@
     "club": "Man United",
     "position": "Midfield",
     "age": 32,
-    "goals": 4,
-    "assists": 2,
+    "goals": 5,
+    "assists": 4,
     "transfer_value": 35000000.0
   },
   {
@@ -1121,7 +1121,7 @@
     "position": "Offence",
     "age": 27,
     "goals": 4,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 75000000.0
   },
   {
@@ -1129,7 +1129,7 @@
     "club": "Man United",
     "position": "Offence",
     "age": 27,
-    "goals": 1,
+    "goals": 3,
     "assists": 2,
     "transfer_value": 75000000.0
   },
@@ -1211,7 +1211,7 @@
     "position": "Defence",
     "age": 25,
     "goals": 1,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 45000000.0
   },
   {
@@ -1282,7 +1282,7 @@
     "club": "Newcastle",
     "position": "Offence",
     "age": 28,
-    "goals": 3,
+    "goals": 6,
     "assists": 2,
     "transfer_value": 32000000.0
   },
@@ -1292,7 +1292,7 @@
     "position": "Offence",
     "age": 24,
     "goals": 2,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 32000000.0
   },
   {
@@ -1408,7 +1408,7 @@
     "club": "Sunderland",
     "position": "Offence",
     "age": 26,
-    "goals": 1,
+    "goals": 2,
     "assists": 0,
     "transfer_value": 18000000.0
   },
@@ -1525,7 +1525,7 @@
     "club": "Tottenham",
     "position": "Midfield",
     "age": 30,
-    "goals": 1,
+    "goals": 3,
     "assists": 0,
     "transfer_value": 20000000.0
   },
@@ -1543,7 +1543,7 @@
     "club": "Tottenham",
     "position": "Midfield",
     "age": 20,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "transfer_value": 35000000.0
   },
@@ -1723,7 +1723,7 @@
     "club": "Leeds United",
     "position": "Offence",
     "age": 29,
-    "goals": 5,
+    "goals": 7,
     "assists": 2,
     "transfer_value": 22000000.0
   },
@@ -1850,7 +1850,7 @@
     "position": "Midfield",
     "age": 26,
     "goals": 3,
-    "assists": 3,
+    "assists": 4,
     "transfer_value": 70000000.0
   },
   {
@@ -1858,7 +1858,7 @@
     "club": "Nottingham",
     "position": "Midfield",
     "age": 29,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "transfer_value": 7000000.0
   },
@@ -1866,7 +1866,7 @@
     "name": "Ibrahim Sangar\u00e9",
     "club": "Nottingham",
     "position": "Midfield",
-    "age": 28,
+    "age": 29,
     "goals": 0,
     "assists": 0,
     "transfer_value": 20000000.0
@@ -2020,8 +2020,8 @@
     "club": "Crystal Palace",
     "position": "Midfield",
     "age": 22,
-    "goals": 0,
-    "assists": 0,
+    "goals": 1,
+    "assists": 1,
     "transfer_value": 70000000.0
   },
   {
@@ -2029,7 +2029,7 @@
     "club": "Crystal Palace",
     "position": "Offence",
     "age": 29,
-    "goals": 0,
+    "goals": 3,
     "assists": 0,
     "transfer_value": 30000000.0
   },
@@ -2318,7 +2318,7 @@
     "position": "Midfield",
     "age": 24,
     "goals": 2,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 8000000.0
   },
   {
@@ -2353,7 +2353,7 @@
     "club": "Brentford",
     "position": "Offence",
     "age": 24,
-    "goals": 1,
+    "goals": 2,
     "assists": 3,
     "transfer_value": 35000000.0
   },
@@ -2443,7 +2443,7 @@
     "club": "Bournemouth",
     "position": "Midfield",
     "age": 27,
-    "goals": 2,
+    "goals": 3,
     "assists": 2,
     "transfer_value": 25000000.0
   },
@@ -2471,7 +2471,7 @@
     "position": "Midfield",
     "age": 23,
     "goals": 1,
-    "assists": 0,
+    "assists": 1,
     "transfer_value": 50000000.0
   },
   {
@@ -2497,7 +2497,7 @@
     "club": "Bournemouth",
     "position": "Offence",
     "age": 27,
-    "goals": 5,
+    "goals": 6,
     "assists": 1,
     "transfer_value": 25000000.0
   },
@@ -2507,7 +2507,7 @@
     "position": "Offence",
     "age": 27,
     "goals": 6,
-    "assists": 4,
+    "assists": 5,
     "transfer_value": 35000000.0
   },
   {
@@ -2668,7 +2668,7 @@
     "club": "Brentford",
     "position": "Offence",
     "age": 25,
-    "goals": 2,
+    "goals": 3,
     "assists": 2,
     "transfer_value": 65000000.0
   },
